@@ -1,0 +1,52 @@
+=== forge build (full) ===
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#asm-keccak256
+
+=== forge test FULL suite ===
+No files changed, compilation skipped
+
+Ran 2 tests for test/T4OnChainVerify.t.sol:T4OnChainVerifyTest
+[PASS] testR71SealVerifiesOnChain() (gas: 230427)
+[PASS] testReversedImageIdFails() (gas: 233515)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 10.47ms (17.68ms CPU time)
+
+Ran 36 tests for test/T4Settlement.t.sol:T4SettlementTest
+[PASS] testSettleHappyPath() (gas: 138723)
+[PASS] testT4_1_deadlineInPastReverts() (gas: 12483)
+[PASS] testT4_1_escrowIsExactlyUnitPriceTimesMaxUnits() (gas: 13899)
+[PASS] testT4_1_idMatchesHubDerivation() (gas: 8944)
+[PASS] testT4_1_zeroCommitmentReverts() (gas: 13482)
+[PASS] testT4_1_zeroMaxUnitsReverts() (gas: 13712)
+[PASS] testT4_1_zeroPriceReverts() (gas: 14502)
+[PASS] testT4_2_unknownRequest() (gas: 22574)
+[PASS] testT4_2_wrongChain() (gas: 23699)
+[PASS] testT4_2_wrongModelRoot() (gas: 26122)
+[PASS] testT4_2_wrongParams() (gas: 30264)
+[PASS] testT4_2_wrongQuery() (gas: 28303)
+[PASS] testT4_2_wrongRequestId() (gas: 23425)
+[PASS] testT4_2_wrongSettlement() (gas: 24084)
+[PASS] testT4_2_wrongSpec() (gas: 23765)
+[PASS] testT4_3_journal319Reverts() (gas: 93816)
+[PASS] testT4_3_journal321Reverts() (gas: 23101)
+[PASS] testT4_3_nonCanonicalSettlementPadding() (gas: 22867)
+[PASS] testT4_4_verifierReturnsData() (gas: 59845)
+[PASS] testT4_4_verifierReverts() (gas: 59868)
+[PASS] testT4_4_wrongVerifierCodehash() (gas: 1248100)
+[PASS] testT4_5_emptyOutput() (gas: 30130)
+[PASS] testT4_5_outputMismatch() (gas: 29486)
+[PASS] testT4_5_storedCommitmentIsHubFormula() (gas: 133467)
+[PASS] testT4_6_chargeAndRefund() (gas: 133792)
+[PASS] testT4_6_overBudget() (gas: 190975)
+[PASS] testT4_6_unitsCeil1001() (gas: 269166)
+[PASS] testT4_6_unitsCeil89() (gas: 131314)
+[PASS] testT4_6_zeroSteps() (gas: 191061)
+[PASS] testT4_7_expired() (gas: 23678)
+[PASS] testT4_7_pastDeadline() (gas: 24737)
+[PASS] testT4_8_payeeIsProver() (gas: 131384)
+[PASS] testT4_8_refundAfterDeadline() (gas: 52884)
+[PASS] testT4_8_refundBeforeDeadline() (gas: 13085)
+[PASS] testT4_8_refundCannotFollowSettlement() (gas: 128948)
+[PASS] testT4_8_secondSettleNotOpen() (gas: 129570)
+Suite result: ok. 36 passed; 0 failed; 0 skipped; finished in 10.55ms (5.38ms CPU time)
+
+Ran 2 test suites in 12.11ms (21.02ms CPU time): 38 tests passed, 0 failed, 0 skipped (38 total tests)

@@ -1,0 +1,12 @@
+No files changed, compilation skipped
+
+Ran 1 test for test/T4RealSealSettle.t.sol:T4RealSealSettleTest
+[PASS] testReproveParams() (gas: 10180)
+Logs:
+  chainId: 31337
+  settlement(address_t4): 0xF62849F9A0B5Bf2913b396098F7c7019b51A820a
+  requestId: 0xb95cb36f98c9918fac3fa775f14d9b909d289203f4ccae6849763fc17bf44095
+
+Suite result: ok. 1 passed; 0 failed; 0 skipped; finished in 10.46ms (103.52µs CPU time)
+
+Ran 1 test suite in 20.92ms (10.46ms CPU time): 1 tests passed, 0 failed, 0 skipped (1 total tests)

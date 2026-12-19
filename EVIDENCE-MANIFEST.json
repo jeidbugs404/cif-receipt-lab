@@ -1,0 +1,730 @@
+{
+  "repo": "receipt-lab",
+  "generated_utc": "2026-12-13T07:17:47Z",
+  "source_claims": "claims/CLAIMS.json",
+  "source_claims_sha256": "d21fda173c8390b0a535dd045adc5ccba8697cd61fc229f5a16ab98bce066923",
+  "home_claim_ids": [
+    "C-T4-02",
+    "C-T4-03"
+  ],
+  "counts": {
+    "TESTED": 2
+  },
+  "claims": [
+    {
+      "id": "C-T4-02",
+      "status": "TESTED",
+      "rows": [
+        {
+          "kind": "test",
+          "file": "t4/test/T4Settlement.t.sol",
+          "token": "testT4_1_idMatchesHubDerivation",
+          "sha256": "f035007b752c19b024ad879252556e8bcc13a7effae738957a9ee38ca646f25e",
+          "bytes": 16316,
+          "token_present": true
+        },
+        {
+          "kind": "test",
+          "file": "t4/test/T4Settlement.t.sol",
+          "token": "testSettleHappyPath",
+          "sha256": "f035007b752c19b024ad879252556e8bcc13a7effae738957a9ee38ca646f25e",
+          "bytes": 16316,
+          "token_present": true
+        },
+        {
+          "kind": "test",
+          "file": "t4/test/T4RealSealSettle.t.sol",
+          "token": "testSettleWithReprovedSeal",
+          "sha256": "bbf17b317e9d9198773cf759e051b2654a7172377e0de344804da6f3e9a5e8c5",
+          "bytes": 9754,
+          "token_present": true
+        },
+        {
+          "kind": "doc",
+          "file": "SPEC.md",
+          "token": "T4Settlement`, a separate immutable contract with its own request and escrow, and the hub is untouched",
+          "sha256": "3db7d9bb86d68bd2b9195260885f335bb5975584ccf7a6eb5b70dbadc79f3e46",
+          "bytes": 201007,
+          "token_present": true
+        }
+      ]
+    },
+    {
+      "id": "C-T4-03",
+      "status": "TESTED",
+      "rows": [
+        {
+          "kind": "test",
+          "file": "t4/test/T4RealSealSettle.t.sol",
+          "token": "testSettleWithReprovedSeal",
+          "sha256": "bbf17b317e9d9198773cf759e051b2654a7172377e0de344804da6f3e9a5e8c5",
+          "bytes": 9754,
+          "token_present": true
+        },
+        {
+          "kind": "test",
+          "file": "t4/test/T4RealSealSettle.t.sol",
+          "token": "testSettleRejectsCorruptedSeal",
+          "sha256": "bbf17b317e9d9198773cf759e051b2654a7172377e0de344804da6f3e9a5e8c5",
+          "bytes": 9754,
+          "token_present": true
+        },
+        {
+          "kind": "doc",
+          "file": "t4/records/C-T4-03-REALSEAL-CLOSE-20261209.md",
+          "token": "C-T4-03 is CLOSED.",
+          "sha256": "b86f60889b913c2148c227b11bcc5bc92e0bb7561060eb161576173ee031f772",
+          "bytes": 11014,
+          "token_present": true
+        },
+        {
+          "kind": "receipt",
+          "file": "t4/evidence/settle-forge-run3.log",
+          "token": "3 passed; 0 failed",
+          "sha256": "11f7adf7b8244f881813cc9179ba85e62a4ab2701dc992cb253b676ea3790295",
+          "bytes": 2462,
+          "token_present": true,
+          "expected_sha256": "11f7adf7b8244f881813cc9179ba85e62a4ab2701dc992cb253b676ea3790295",
+          "sha256_match": true
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "id": "C-V15-01",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-02",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-03",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-04",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-05",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-06",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-07",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-08",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-09",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-10",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-11",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-12",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-13",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-14",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-15",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-16",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-17",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-18",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-19",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-20",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-21",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-22",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-23",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-24",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-25",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-26",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-27",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-28",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-29",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-30",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-31",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-32",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-33",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-34",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-35",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-36",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-37",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-38",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-39",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-40",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-41",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-42",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-43",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-44",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-45",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-46",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V15-47",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V16-01",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V16-02",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V16-03",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V16-04",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V16-05",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V16-06",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V16-07",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V16-08",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-RE-01",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-RE-02",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-RE-03",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-RE-04",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-RE-05",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-RE-06",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-RE-07",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-RE-08",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-RE-09",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-RE-10",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-RE-11",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-RE-12",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-RE-13",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-T3-01",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-T3-02",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-T3-03",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-T3-04",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-T3-05",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-T3-06",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-T3-07",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-T3-08",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-T3-09",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-T3-10",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-T3-11",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-T3-12",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-T3-13",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-T3-14",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-T3-15",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-T3-16",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-T3-17",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-T3-18",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-T3-19",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-T3-20",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-T3-21",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-T3-22",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V20-02",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V20-04",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V20-05",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V20-06",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V20-07",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V20-08",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V20-09",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V20-10",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V20-11",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V20-12",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V20-13",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V20-14",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V21-01",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V21-02",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V21-03",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V21-04",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V21-05",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V21-06",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V21-07",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V21-08",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V22-01",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V22-02",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V22-03",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V22-04",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V22-05",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V22-06",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V22-07",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V22-08",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V22-09",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V22-10",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V22-11",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-V22-12",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-QVM-01",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-QVM-02",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-QVM-03",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-QVM-04",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-QVM-05",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-QVM-06",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-QVM2-01",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-QVM2-02",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-QVM2-03",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-QVM2-04",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-QVM2-05",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-QVM2-06",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-QVM2-07",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-QVM2-10",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-QVM2-08",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-QVM2-09",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-QVM2-11",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-R23-01",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-R23-02",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-R23-03",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-R68-01",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-R68-02",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-R69-01",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-R69-02",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-R69-03",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-R70-01",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-R70-02",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-R70-03",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-R70-04",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-R70-05",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-R70-06",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-R70-07",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-R70-08",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-R70-09",
+      "home_repo": "exact-inference"
+    },
+    {
+      "id": "C-T4-01",
+      "home_repo": "exact-inference"
+    }
+  ],
+  "verification": {
+    "rows": 8,
+    "failures": 0,
+    "failure_detail": [],
+    "sanitizations": 0,
+    "sanitization_detail": []
+  }
+}

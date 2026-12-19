@@ -1,0 +1,404 @@
+Compiling 1 files with Solc 0.8.26
+Solc 0.8.26 finished in 3.30s
+Compiler run successful with warnings:
+Warning (2018): Function state mutability can be restricted to view
+  --> test/T4OnChainVerify.t.sol:35:5:
+   |
+35 |     function testR71SealVerifiesOnChain() external {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+Warning (2018): Function state mutability can be restricted to view
+  --> test/T4OnChainVerify.t.sol:48:5:
+   |
+48 |     function testReversedImageIdFails() external {
+   |     ^ (Relevant source part starts here and spans across multiple lines).
+
+note[mixed-case-variable]: mutable variables should use mixedCase
+  --> src/StructHash.sol:50:16
+   |
+50 |         bytes2 downLenLE = bytes2((downLen << 8) | (downLen >> 8));
+   |                ^^^^^^^^^ help: consider using: `downLenLe`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-variable
+
+note[mixed-case-function]: function names should use mixedCase
+  --> src/groth16/RiscZeroGroth16Verifier.sol:90:14
+   |
+90 |     function verifier_key_digest() internal pure returns (bytes32) {
+   |              ^^^^^^^^^^^^^^^^^^^ help: consider using: `verifierKeyDigest`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-function
+
+note[mixed-case-variable]: mutable variables should use mixedCase
+  --> src/groth16/RiscZeroGroth16Verifier.sol:91:26
+   |
+91 |         bytes32[] memory ic_digests = new bytes32[](6);
+   |                          ^^^^^^^^^^ help: consider using: `icDigests`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-variable
+
+note[unused-import]: unused imports should be removed
+  --> src/StructHash.sol:21:9
+   |
+21 | import {reverseByteOrderUint16} from "./Util.sol";
+   |         ^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#unused-import
+
+note[mixed-case-variable]: mutable variables should use mixedCase
+   --> src/IRiscZeroVerifier.sol:112:13
+    |
+112 |     bytes32 merkle_root;
+    |             ^^^^^^^^^^^ help: consider using: `merkleRoot`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-variable
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:30:22
+   |
+30 |     uint256 constant alphax = 16428432848801857252194528405604668803277877773566238944394625302971855135431;
+   |                      ^^^^^^ help: consider using: `ALPHAX`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+note[mixed-case-variable]: mutable variables should use mixedCase
+   --> src/groth16/RiscZeroGroth16Verifier.sol:115:25
+    |
+115 |     constructor(bytes32 control_root, bytes32 bn254_control_id) {
+    |                         ^^^^^^^^^^^^ help: consider using: `controlRoot`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-variable
+
+note[mixed-case-variable]: mutable variables should use mixedCase
+   --> src/groth16/RiscZeroGroth16Verifier.sol:115:47
+    |
+115 |     constructor(bytes32 control_root, bytes32 bn254_control_id) {
+    |                                               ^^^^^^^^^^^^^^^^ help: consider using: `bn254ControlId`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-variable
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:31:22
+   |
+31 |     uint256 constant alphay = 16846502678714586896801519656441059708016666274385668027902869494772365009666;
+   |                      ^^^^^^ help: consider using: `ALPHAY`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+note[unused-import]: unused imports should be removed
+  --> src/groth16/RiscZeroGroth16Verifier.sol:22:9
+   |
+22 | import {ControlID} from "./ControlID.sol";
+   |         ^^^^^^^^^
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#unused-import
+
+note[unused-import]: unused imports should be removed
+  --> src/groth16/RiscZeroGroth16Verifier.sol:25:5
+   |
+25 |     ExitCode,
+   |     ^^^^^^^^
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#unused-import
+
+note[unused-import]: unused imports should be removed
+  --> src/groth16/RiscZeroGroth16Verifier.sol:32:5
+   |
+32 |     SystemExitCode,
+   |     ^^^^^^^^^^^^^^
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#unused-import
+
+note[unused-import]: unused imports should be removed
+  --> src/groth16/RiscZeroGroth16Verifier.sol:36:34
+   |
+36 | import {reverseByteOrderUint256, reverseByteOrderUint32} from "../Util.sol";
+   |                                  ^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#unused-import
+
+note[named-struct-fields]: prefer initializing structs with named fields
+  --> src/IRiscZeroVerifier.sol:75:16
+   |
+75 |           return ReceiptClaim(
+   |  ________________^
+76 | |             imageId,
+77 | |             SYSTEM_STATE_ZERO_DIGEST,
+78 | |             ExitCode(SystemExitCode.Halted, 0),
+79 | |             bytes32(0),
+80 | |             Output(journalDigest, bytes32(0)).digest()
+81 | |         );
+   | |_________^ help: consider using named fields: `ReceiptClaim({ preStateDigest: imageId, postStateDigest: SYSTEM_STATE_ZERO_DIGEST, exitCode: ExitCode(SystemExitCode.Halted, 0), input: bytes32(0), output: Output(journalDigest, bytes32(0)).digest() })`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#named-struct-fields
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:32:22
+   |
+32 |     uint256 constant betax1 = 3182164110458002340215786955198810119980427837186618912744689678939861918171;
+   |                      ^^^^^^ help: consider using: `BETAX1`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:33:22
+   |
+33 |     uint256 constant betax2 = 16348171800823588416173124589066524623406261996681292662100840445103873053252;
+   |                      ^^^^^^ help: consider using: `BETAX2`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:34:22
+   |
+34 |     uint256 constant betay1 = 4920802715848186258981584729175884379674325733638798907835771393452862684714;
+   |                      ^^^^^^ help: consider using: `BETAY1`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:35:22
+   |
+35 |     uint256 constant betay2 = 19687132236965066906216944365591810874384658708175106803089633851114028275753;
+   |                      ^^^^^^ help: consider using: `BETAY2`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:36:22
+   |
+36 |     uint256 constant gammax1 = 11559732032986387107991004021392285783925812861821192530917403151452391805634;
+   |                      ^^^^^^^ help: consider using: `GAMMAX1`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:37:22
+   |
+37 |     uint256 constant gammax2 = 10857046999023057135944570762232829481370756359578518086990519993285655852781;
+   |                      ^^^^^^^ help: consider using: `GAMMAX2`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:38:22
+   |
+38 |     uint256 constant gammay1 = 4082367875863433681332203403145435568316851327593401208105741076214120093531;
+   |                      ^^^^^^^ help: consider using: `GAMMAY1`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+warning[unsafe-typecast]: typecasts that can truncate values should be checked
+   --> src/groth16/RiscZeroGroth16Verifier.sol:141:25
+    |
+141 |         return (bytes16(uint128(reversed)), bytes16(uint128(reversed >> 128)));
+    |                         ^^^^^^^^^^^^^^^^^
+    |
+    = note: consider disabling this lint if you're certain the cast is safe
+            
+            // casting to 'uint128' is safe because [explain why]
+            // forge-lint: disable-next-line(unsafe-typecast)
+            
+            
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#unsafe-typecast
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:39:22
+   |
+39 |     uint256 constant gammay2 = 8495653923123431417604973247489272438418190587263600148770280649306958101930;
+   |                      ^^^^^^^ help: consider using: `GAMMAY2`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:40:22
+   |
+40 |     uint256 constant deltax1 = 15616655295497688016920922285786248029410410634174255119755032442279507261612;
+   |                      ^^^^^^^ help: consider using: `DELTAX1`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:41:22
+   |
+41 |     uint256 constant deltax2 = 15776672394616990683767400715354533957990327248900631669473166016258279232588;
+   |                      ^^^^^^^ help: consider using: `DELTAX2`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:42:22
+   |
+42 |     uint256 constant deltay1 = 15603769682755083227316504195454390494226357053638046843688553601570183264395;
+   |                      ^^^^^^^ help: consider using: `DELTAY1`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:43:22
+   |
+43 |     uint256 constant deltay2 = 6666730711543397578682474175129345128534747409410156889826997147291122518312;
+   |                      ^^^^^^^ help: consider using: `DELTAY2`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:45:22
+   |
+45 |     uint256 constant IC0x = 18663918579753010382002747204100316475180663666125247285366810668134508578264;
+   |                      ^^^^ help: consider using: `IC0X`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:46:22
+   |
+46 |     uint256 constant IC0y = 17189072794432247265173990289507014998311702955803346313941168113828133843434;
+   |                      ^^^^ help: consider using: `IC0Y`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:48:22
+   |
+48 |     uint256 constant IC1x = 10995657406716404592042449088731908804822551193011116024160605390904112699922;
+   |                      ^^^^ help: consider using: `IC1X`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:49:22
+   |
+49 |     uint256 constant IC1y = 16840054500543522560166231854936072122401577171365452702445604851845250658027;
+   |                      ^^^^ help: consider using: `IC1Y`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:51:22
+   |
+51 |     uint256 constant IC2x = 17223746139751910493708334502747005647365937123243899090309734281916083451762;
+   |                      ^^^^ help: consider using: `IC2X`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:52:22
+   |
+52 |     uint256 constant IC2y = 4092210736358501801028887881307062309243791997444282548134854129284894411044;
+   |                      ^^^^ help: consider using: `IC2Y`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:54:22
+   |
+54 |     uint256 constant IC3x = 3765213192101990618643617040373059738050185238026301923348610794767426428033;
+   |                      ^^^^ help: consider using: `IC3X`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:55:22
+   |
+55 |     uint256 constant IC3y = 12210223264334159465299028585581460715942724522871187397965100355295734194591;
+   |                      ^^^^ help: consider using: `IC3Y`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:57:22
+   |
+57 |     uint256 constant IC4x = 10211980968769599651826920300372241897389214017084266564307091587192484525770;
+   |                      ^^^^ help: consider using: `IC4X`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:58:22
+   |
+58 |     uint256 constant IC4y = 6627619408770540710319105693121261544533216204749218194792386277379533604252;
+   |                      ^^^^ help: consider using: `IC4Y`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:60:22
+   |
+60 |     uint256 constant IC5x = 13454640350766589059799184485082639692652215534373479852236969801352010275184;
+   |                      ^^^^ help: consider using: `IC5X`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:61:22
+   |
+61 |     uint256 constant IC5y = 8731676129773990833613417922371950977268622282768299686490610454524284784606;
+   |                      ^^^^ help: consider using: `IC5Y`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:64:21
+   |
+64 |     uint16 constant pVk = 0;
+   |                     ^^^ help: consider using: `P_VK`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:65:21
+   |
+65 |     uint16 constant pPairing = 128;
+   |                     ^^^^^^^^ help: consider using: `P_PAIRING`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> src/groth16/Groth16Verifier.sol:67:21
+   |
+67 |     uint16 constant pLastMem = 896;
+   |                     ^^^^^^^^ help: consider using: `P_LAST_MEM`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+warning[unsafe-typecast]: typecasts that can truncate values should be checked
+   --> src/groth16/RiscZeroGroth16Verifier.sol:141:53
+    |
+141 |         return (bytes16(uint128(reversed)), bytes16(uint128(reversed >> 128)));
+    |                                                     ^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = note: consider disabling this lint if you're certain the cast is safe
+            
+            // casting to 'uint128' is safe because [explain why]
+            // forge-lint: disable-next-line(unsafe-typecast)
+            
+            
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#unsafe-typecast
+
+note[named-struct-fields]: prefer initializing structs with named fields
+  --> src/IRiscZeroVerifier.sol:78:13
+   |
+78 |             ExitCode(SystemExitCode.Halted, 0),
+   |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ help: consider using named fields: `ExitCode({ system: SystemExitCode.Halted, user: 0 })`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#named-struct-fields
+
+note[named-struct-fields]: prefer initializing structs with named fields
+  --> src/IRiscZeroVerifier.sol:80:13
+   |
+80 |             Output(journalDigest, bytes32(0)).digest()
+   |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ help: consider using named fields: `Output({ journalDigest: journalDigest, assumptionsDigest: bytes32(0) })`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#named-struct-fields
+
+===BUILD_OK===
+No files changed, compilation skipped
+
+Ran 2 tests for test/T4OnChainVerify.t.sol:T4OnChainVerifyTest
+[PASS] testR71SealVerifiesOnChain() (gas: 230427)
+[PASS] testReversedImageIdFails() (gas: 233515)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 46.65ms (33.61ms CPU time)
+
+Ran 1 test suite in 72.08ms (46.65ms CPU time): 2 tests passed, 0 failed, 0 skipped (2 total tests)
+===TEST_DONE===

@@ -1,0 +1,29 @@
+# r72 roadmap prep: on-chain verification of the r71 tier-4 seal.
+# Pinned to the vendored risc0-ethereum-contracts toolchain: forge 1.5.1-stable,
+# solc 0.8.26 (cached at ~/.local/share/svm/0.8.26/solc-0.8.26), via_ir, cancun,
+# optimizer 200 runs, no metadata hash (byte-stable builds). offline = true: the
+# build fetches nothing. libs/ holds symlinks to the r71 check tree's vendored
+# forge-std and OpenZeppelin 5.4.0; the risc0 src/ is a copy of the vendor tree's
+# src/. Nothing under r69/r70/r71 publish kits or trees is read for write.
+[profile.default]
+src = "src"
+test = "test"
+out = "out"
+cache_path = "cache"
+libs = ["lib"]
+solc_version = "0.8.26"
+evm_version = "cancun"
+via_ir = true
+optimizer = true
+optimizer_runs = 200
+bytecode_hash = "none"
+offline = true
+ffi = false
+remappings = [
+  "forge-std/=lib/forge-std/src/",
+  "openzeppelin/contracts/=lib/openzeppelin-5.4.0/",
+]
+
+[profile.default.fuzz]
+runs = 16
+seed = "0xc1f"

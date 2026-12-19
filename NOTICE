@@ -1,0 +1,7 @@
+CIF receipt-lab
+
+The T4 settlement and RISC Zero surface is Apache-2.0 (see LICENSE).
+Two vendored verifier files under t4/src/groth16/ are GPL-3.0 and form a
+clearly separated component with its own LICENSE-GPL3 and README-GPL3.md.
+Vendored third-party libraries keep their own licences, reproduced in
+THIRD-PARTY-NOTICES.md.

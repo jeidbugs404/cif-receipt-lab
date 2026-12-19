@@ -1,0 +1,59 @@
+{
+  "claims": [
+    {
+      "claim": "T4 settles through its own T4Settlement contract because InferenceHub refuses any tier but 1, 2 and 3; the hub's bytes, tiers, encodings and escrow are unchanged, and tiers 1 and 2 remain the fallback.",
+      "doc": [
+        {
+          "file": "SPEC.md",
+          "token": "T4Settlement`, a separate immutable contract with its own request and escrow, and the hub is untouched"
+        }
+      ],
+      "id": "C-T4-02",
+      "status": "TESTED",
+      "spec": "SPEC §8.5.5, rules T4-1 to T4-9",
+      "test": [
+        {
+          "file": "t4/test/T4Settlement.t.sol",
+          "token": "testT4_1_idMatchesHubDerivation"
+        },
+        {
+          "file": "t4/test/T4Settlement.t.sol",
+          "token": "testSettleHappyPath"
+        },
+        {
+          "file": "t4/test/T4RealSealSettle.t.sol",
+          "token": "testSettleWithReprovedSeal"
+        }
+      ]
+    },
+    {
+      "claim": "The T4 settlement source, tests and vendored risc0 Groth16 verifier are in this tree; a matching-parameter re-proved RISC Zero seal settled against the real verifier on a local EVM, and a one-bit-corrupted seal reverted BadProof. The proof is of the specified QVM output on that deployment, not an attestation appraisal or production deployment.",
+      "doc": [
+        {
+          "file": "t4/records/C-T4-03-REALSEAL-CLOSE-20261209.md",
+          "token": "C-T4-03 is CLOSED."
+        }
+      ],
+      "id": "C-T4-03",
+      "status": "TESTED",
+      "spec": "SPEC §8.5.5, rules T4-1 to T4-9, VERIFICATION §r73",
+      "test": [
+        {
+          "file": "t4/test/T4RealSealSettle.t.sol",
+          "token": "testSettleWithReprovedSeal"
+        },
+        {
+          "file": "t4/test/T4RealSealSettle.t.sol",
+          "token": "testSettleRejectsCorruptedSeal"
+        }
+      ],
+      "receipt": [
+        {
+          "file": "t4/evidence/settle-forge-run3.log",
+          "sha256": "11f7adf7b8244f881813cc9179ba85e62a4ab2701dc992cb253b676ea3790295",
+          "token": "3 passed; 0 failed"
+        }
+      ]
+    }
+  ]
+}

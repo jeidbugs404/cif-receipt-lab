@@ -1,0 +1,108 @@
+{
+  "generated_utc": "2026-12-13T08:34:12Z",
+  "original_manifest": "MANIFEST.r73-original.sha256",
+  "original_manifest_sha256": "2d13cda2fcf1bebb0981a8cc8935511352d3f48097947d118b0cc46320a13525",
+  "released_manifest": "MANIFEST.sha256",
+  "note": "Every file listed in MANIFEST.sha256 differs from its internal r73 bytes only by the documented licence-header and path-sanitization transformations below. Every transformation was verified byte-for-byte against the original file. The original manifest is retained unchanged. Test-generated out/, cache/ and target/ directories are excluded from the release.",
+  "entries": [
+    {
+      "file": "evidence/PROVE-RECEIPT-reprove1.txt",
+      "original_sha256": "66383336773dfe1dcd9051897541bc4983e70e3ecf41aa285b2615863be3baa8",
+      "released_sha256": "631867b8615dc34fc4e9e815c47672833dfe47e620056d164cf6de827db64581",
+      "original_bytes": 2842,
+      "released_bytes": 2455,
+      "change": "Replaced host-specific build paths with $F/$SEC placeholders; proof parameters, hashes and results unchanged.",
+      "transformation_verified": true
+    },
+    {
+      "file": "evidence/WRAP-RECEIPT-12.txt",
+      "original_sha256": "7009d7789ed2205deaf891fabfef3da6a97aa7197f2102284bbc924a07398efb",
+      "released_sha256": "3136adb26c093b034c58f36820a1a98434347efa2c3b97292d059efac5625192",
+      "original_bytes": 3181,
+      "released_bytes": 2724,
+      "change": "Replaced host-specific build paths with $F/$SEC placeholders; proof parameters, hashes and results unchanged.",
+      "transformation_verified": true
+    },
+    {
+      "file": "records/C-T4-03-REALSEAL-CLOSE-20261209.md",
+      "original_sha256": "4f2900561aed762436709070af3939a21044eaf5618037c67f9d04f69579430f",
+      "released_sha256": "b86f60889b913c2148c227b11bcc5bc92e0bb7561060eb161576173ee031f772",
+      "original_bytes": 11036,
+      "released_bytes": 11014,
+      "change": "Replaced host-specific build paths with internal-build-directory descriptions and omitted an internal thread id.",
+      "transformation_verified": true
+    },
+    {
+      "file": "records/T4SETTLEMENT-RECORD-20261208.md",
+      "original_sha256": "101476052c71ab75cc4cfaedbf90852d0e0593ea5baae0546534f712a9a622d9",
+      "released_sha256": "f27c2ba7aa0770a5cef256bb9c26533a0e31dd11bb8941fc474ba995b8c70f4e",
+      "original_bytes": 18294,
+      "released_bytes": 18259,
+      "change": "Removed the absolute forge binary path; version and all measurements unchanged.",
+      "transformation_verified": true
+    },
+    {
+      "file": "src/event_query.rs",
+      "original_sha256": "e485dab3a99972a4ba0ac9cc7087a5f28781954a78e934a36e7367cbcc9d4501",
+      "released_sha256": "44acf4f19b605a50f0cae5817f738c8a183a098d10d66ce84c0124b2b18e651a",
+      "original_bytes": 1965,
+      "released_bytes": 2004,
+      "change": "Added SPDX-License-Identifier: Apache-2.0 header.",
+      "transformation_verified": true
+    },
+    {
+      "file": "src/groth16.rs",
+      "original_sha256": "50762729039abc98a6e24aaba237b8b985622336f9b0878741d3bca7bd540dbd",
+      "released_sha256": "b989dc526fa1bca208ae6b7c1822dee451dc32ff9aabecde034f4760722a5de3",
+      "original_bytes": 8925,
+      "released_bytes": 8964,
+      "change": "Added SPDX-License-Identifier: Apache-2.0 header.",
+      "transformation_verified": true
+    },
+    {
+      "file": "src/lib.rs",
+      "original_sha256": "cccb5213ae4b7cf473efb75a77a808dcefb264acbd3dd77505b958be2b2b86aa",
+      "released_sha256": "b520478704cf262df3abbd6a2e0da80076282a4c6486afac90a957c5c5ed9304",
+      "original_bytes": 5091,
+      "released_bytes": 5130,
+      "change": "Added SPDX-License-Identifier: Apache-2.0 header.",
+      "transformation_verified": true
+    },
+    {
+      "file": "src/receipt.rs",
+      "original_sha256": "e69a834043b34b06fcadb11b1cecd58e8072062e3388b48eb69bd293007a0278",
+      "released_sha256": "83af0166f8a6ec995e5136e4359c20a25281df2ed215bbac01d7504ab9bee8ef",
+      "original_bytes": 4243,
+      "released_bytes": 4282,
+      "change": "Added SPDX-License-Identifier: Apache-2.0 header.",
+      "transformation_verified": true
+    },
+    {
+      "file": "src/selector.rs",
+      "original_sha256": "04cf71802dc9b92b458f54f2f59563eea430993b96b13e3987011fe0e2175262",
+      "released_sha256": "4abcf40524936253e052de2ccf4f62b71d53204d76cd3b202544f452371c0261",
+      "original_bytes": 8131,
+      "released_bytes": 8170,
+      "change": "Added SPDX-License-Identifier: Apache-2.0 header.",
+      "transformation_verified": true
+    },
+    {
+      "file": "src/set_verifier.rs",
+      "original_sha256": "7b227b956591739fd59d7d744d758fa7f7ba465f18eae28a7b480b2d18d9bed3",
+      "released_sha256": "9c599d464b361f572a0783a9a0a55977da6557a896b0a95672da4edde8bfa54f",
+      "original_bytes": 9026,
+      "released_bytes": 9065,
+      "change": "Added SPDX-License-Identifier: Apache-2.0 header.",
+      "transformation_verified": true
+    },
+    {
+      "file": "README.md",
+      "original_sha256": "6fd2d0e8dc00e23088fff2c0b658c7822752c2d07c285031fae415bb57bb139a",
+      "released_sha256": "8ad2b36fa443a62150ee888254a3d74efa0e261ebac767550f0960c3b2730d48",
+      "original_bytes": 5205,
+      "released_bytes": 6015,
+      "change": "Replaced the absolute forge path with `forge`, updated the two sanitized proof-receipt shas, documented the release manifest/sanitization, and corrected the settlement-suite composition wording without changing test counts or evidence.",
+      "transformation_verified": true
+    }
+  ]
+}
